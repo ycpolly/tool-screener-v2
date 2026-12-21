@@ -1749,13 +1749,13 @@
   },
   "3450": {
     "paidInCapital": 14.57,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 41.58,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 41.33,
-    "fubonPrice": 305.0,
-    "trailingEps": 7.3796,
-    "updatedAt": "2026-12-02"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 38.89,
+    "fubonPrice": 287.0,
+    "trailingEps": 7.3798,
+    "updatedAt": "2026-12-21"
   },
   "3455": {
     "paidInCapital": 5.99,
@@ -1958,13 +1958,13 @@
   },
   "3673": {
     "paidInCapital": 40.67,
-    "capitalUpdatedAt": "2026-11-11",
-    "industryPe": 82.46,
-    "industryPeUpdatedAt": "2026-11-11",
-    "pe": 13.56,
-    "fubonPrice": 62.1,
-    "trailingEps": 4.5796,
-    "updatedAt": "2026-11-11"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 64.4,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 12.99,
+    "fubonPrice": 54.8,
+    "trailingEps": 4.2186,
+    "updatedAt": "2026-12-21"
   },
   "3675": {
     "paidInCapital": 5.31,
@@ -2835,13 +2835,13 @@
   },
   "6152": {
     "paidInCapital": 16.77,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 90.15,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 8.65,
-    "fubonPrice": 18.25,
-    "updatedAt": "2026-12-02",
-    "trailingEps": 2.1098
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 94.54,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 8.48,
+    "fubonPrice": 17.9,
+    "updatedAt": "2026-12-21",
+    "trailingEps": 2.1108
   },
   "6163": {
     "paidInCapital": 15.17,
@@ -3717,13 +3717,13 @@
   },
   "8040": {
     "paidInCapital": 9.64,
-    "capitalUpdatedAt": "2026-11-09",
-    "industryPe": 52.18,
-    "industryPeUpdatedAt": "2026-11-09",
-    "pe": 855.0,
-    "fubonPrice": 68.4,
-    "trailingEps": 0.08,
-    "updatedAt": "2026-11-09"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 131.48,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 134.0,
+    "fubonPrice": 67.0,
+    "trailingEps": 0.5,
+    "updatedAt": "2026-12-21"
   },
   "8042": {
     "paidInCapital": 14.31,
@@ -3866,13 +3866,13 @@
   },
   "8261": {
     "paidInCapital": 11.89,
-    "capitalUpdatedAt": "2026-11-10",
-    "industryPe": 52.31,
-    "industryPeUpdatedAt": "2026-11-10",
-    "pe": 20.16,
-    "fubonPrice": 126.0,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 16.8,
+    "fubonPrice": 105.0,
     "trailingEps": 6.25,
-    "updatedAt": "2026-11-10"
+    "updatedAt": "2026-12-21"
   },
   "8289": {
     "paidInCapital": 6.83,
@@ -3956,13 +3956,13 @@
   },
   "8936": {
     "paidInCapital": 24.81,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 25.12,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 9.15,
-    "fubonPrice": 34.5,
-    "trailingEps": 3.7705,
-    "updatedAt": "2026-12-02"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 25.95,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 9.69,
+    "fubonPrice": 36.55,
+    "trailingEps": 3.7719,
+    "updatedAt": "2026-12-21"
   },
   "8938": {
     "paidInCapital": 15.7,
@@ -4330,12 +4330,12 @@
   },
   "2254": {
     "paidInCapital": 6.39,
-    "capitalUpdatedAt": "2026-11-19",
-    "industryPe": 62.3,
-    "industryPeUpdatedAt": "2026-11-19",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 69.34,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 110.0,
-    "updatedAt": "2026-11-19"
+    "fubonPrice": 135.5,
+    "updatedAt": "2026-12-21"
   },
   "2305": {
     "paidInCapital": 20.57,
@@ -4437,13 +4437,13 @@
   },
   "2515": {
     "paidInCapital": 168.85,
-    "capitalUpdatedAt": "2026-11-06",
-    "industryPe": 92.34,
-    "industryPeUpdatedAt": "2026-11-06",
-    "pe": 22.29,
-    "fubonPrice": 10.7,
-    "trailingEps": 0.48,
-    "updatedAt": "2026-11-06"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 87.61,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 21.7,
+    "fubonPrice": 9.33,
+    "trailingEps": 0.43,
+    "updatedAt": "2026-12-21"
   },
   "2614": {
     "paidInCapital": 47.84,
@@ -4505,14 +4505,14 @@
     "updatedAt": "2026-11-13"
   },
   "3141": {
-    "paidInCapital": 7.55,
-    "capitalUpdatedAt": "2026-11-18",
-    "industryPe": 39.24,
-    "industryPeUpdatedAt": "2026-11-18",
-    "pe": 14.93,
-    "fubonPrice": 72.7,
-    "trailingEps": 4.8694,
-    "updatedAt": "2026-11-18"
+    "paidInCapital": 7.54,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 131.48,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 12.81,
+    "fubonPrice": 62.4,
+    "trailingEps": 4.8712,
+    "updatedAt": "2026-12-21"
   },
   "3147": {
     "paidInCapital": 4.37,
@@ -4651,13 +4651,13 @@
   },
   "3447": {
     "paidInCapital": 7.74,
-    "capitalUpdatedAt": "2026-10-09",
-    "industryPe": 84.4,
-    "industryPeUpdatedAt": "2026-10-09",
-    "pe": 15.51,
-    "fubonPrice": 30.25,
-    "trailingEps": 1.9504,
-    "updatedAt": "2026-10-09"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 94.54,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 20.83,
+    "fubonPrice": 21.25,
+    "trailingEps": 1.0202,
+    "updatedAt": "2026-12-21"
   },
   "3479": {
     "paidInCapital": 7.31,
@@ -4681,12 +4681,12 @@
   },
   "3523": {
     "paidInCapital": 6.43,
-    "capitalUpdatedAt": "2026-12-03",
-    "industryPe": 37.65,
-    "industryPeUpdatedAt": "2026-12-03",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 33.79,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 11.15,
-    "updatedAt": "2026-12-03"
+    "fubonPrice": 11.8,
+    "updatedAt": "2026-12-21"
   },
   "3527": {
     "paidInCapital": 4.44,
@@ -4729,12 +4729,12 @@
   },
   "3593": {
     "paidInCapital": 5.58,
-    "capitalUpdatedAt": "2026-11-18",
-    "industryPe": 35.29,
-    "industryPeUpdatedAt": "2026-11-18",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 32.87,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 8.6,
-    "updatedAt": "2026-11-18"
+    "fubonPrice": 6.79,
+    "updatedAt": "2026-12-21"
   },
   "3597": {
     "paidInCapital": 3.92,
@@ -4911,12 +4911,12 @@
   },
   "4171": {
     "paidInCapital": 5.81,
-    "capitalUpdatedAt": "2026-10-09",
-    "industryPe": 17.94,
-    "industryPeUpdatedAt": "2026-10-09",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 19.66,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 19.85,
-    "updatedAt": "2026-10-09"
+    "fubonPrice": 13.4,
+    "updatedAt": "2026-12-21"
   },
   "4175": {
     "paidInCapital": 4.23,
@@ -5547,13 +5547,13 @@
   },
   "6683": {
     "paidInCapital": 2.76,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 38.82,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 36.26,
-    "fubonPrice": 842.0,
-    "trailingEps": 23.2212,
-    "updatedAt": "2026-12-02"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 131.48,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 31.83,
+    "fubonPrice": 739.0,
+    "trailingEps": 23.2171,
+    "updatedAt": "2026-12-21"
   },
   "6719": {
     "paidInCapital": 8.45,
@@ -5566,14 +5566,14 @@
     "updatedAt": "2026-10-29"
   },
   "6720": {
-    "paidInCapital": 3.02,
-    "capitalUpdatedAt": "2026-11-16",
-    "industryPe": 40.83,
-    "industryPeUpdatedAt": "2026-11-16",
-    "pe": 30.65,
-    "fubonPrice": 95.0,
-    "trailingEps": 3.0995,
-    "updatedAt": "2026-11-16"
+    "paidInCapital": 3.03,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 131.48,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 30.32,
+    "fubonPrice": 94.0,
+    "trailingEps": 3.1003,
+    "updatedAt": "2026-12-21"
   },
   "6751": {
     "paidInCapital": 2.22,
@@ -5617,13 +5617,13 @@
   },
   "6843": {
     "paidInCapital": 3.33,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 40.55,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 23.82,
-    "fubonPrice": 40.5,
-    "trailingEps": 1.7003,
-    "updatedAt": "2026-12-02"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 40.75,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 23.09,
+    "fubonPrice": 39.25,
+    "trailingEps": 1.6999,
+    "updatedAt": "2026-12-21"
   },
   "6921": {
     "paidInCapital": 3.23,
@@ -5686,33 +5686,33 @@
   },
   "7747": {
     "paidInCapital": 3.02,
-    "capitalUpdatedAt": "2026-12-03",
-    "industryPe": 81.83,
-    "industryPeUpdatedAt": "2026-12-03",
-    "pe": 23.56,
-    "fubonPrice": 123.0,
-    "trailingEps": 5.2207,
-    "updatedAt": "2026-12-03"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 83.32,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 23.47,
+    "fubonPrice": 122.5,
+    "trailingEps": 5.2194,
+    "updatedAt": "2026-12-21"
   },
   "7749": {
     "paidInCapital": 4.65,
-    "capitalUpdatedAt": "2026-11-13",
-    "industryPe": 49.85,
-    "industryPeUpdatedAt": "2026-11-13",
-    "pe": 19.08,
-    "fubonPrice": 282.0,
-    "trailingEps": 14.7799,
-    "updatedAt": "2026-11-13"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 17.59,
+    "fubonPrice": 260.0,
+    "trailingEps": 14.7811,
+    "updatedAt": "2026-12-21"
   },
   "7792": {
     "paidInCapital": 4.67,
-    "capitalUpdatedAt": "2026-11-10",
-    "industryPe": 132.92,
-    "industryPeUpdatedAt": "2026-11-10",
-    "pe": 26.04,
-    "fubonPrice": 288.0,
-    "trailingEps": 11.0599,
-    "updatedAt": "2026-11-10"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 113.69,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 19.07,
+    "fubonPrice": 236.5,
+    "trailingEps": 12.4017,
+    "updatedAt": "2026-12-21"
   },
   "8038": {
     "paidInCapital": 6.23,
@@ -5775,12 +5775,13 @@
   },
   "8087": {
     "paidInCapital": 3.86,
-    "capitalUpdatedAt": "2026-11-12",
-    "industryPe": 32.12,
-    "industryPeUpdatedAt": "2026-11-12",
-    "pe": null,
-    "fubonPrice": 19.9,
-    "updatedAt": "2026-11-12"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 48.71,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 110.38,
+    "fubonPrice": 14.35,
+    "updatedAt": "2026-12-21",
+    "trailingEps": 0.13
   },
   "8092": {
     "paidInCapital": 5.72,
@@ -5993,13 +5994,13 @@
   },
   "6662": {
     "paidInCapital": 2.56,
-    "capitalUpdatedAt": "2026-11-20",
-    "industryPe": 28.77,
-    "industryPeUpdatedAt": "2026-11-20",
-    "pe": 16.12,
-    "fubonPrice": 28.05,
-    "trailingEps": 1.7401,
-    "updatedAt": "2026-11-20"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 30.47,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 16.01,
+    "fubonPrice": 27.85,
+    "trailingEps": 1.7395,
+    "updatedAt": "2026-12-21"
   },
   "6021": {
     "paidInCapital": 31.2,
@@ -6091,13 +6092,13 @@
   },
   "6762": {
     "paidInCapital": 3.69,
-    "capitalUpdatedAt": "2026-11-13",
-    "industryPe": 42.65,
-    "industryPeUpdatedAt": "2026-11-13",
-    "pe": 300.0,
-    "fubonPrice": 150.0,
-    "trailingEps": 0.5,
-    "updatedAt": "2026-11-13"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 30.47,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 85.07,
+    "fubonPrice": 122.5,
+    "trailingEps": 1.44,
+    "updatedAt": "2026-12-21"
   },
   "6185": {
     "paidInCapital": 14.99,
@@ -6208,12 +6209,12 @@
   },
   "6180": {
     "paidInCapital": 17.55,
-    "capitalUpdatedAt": "2026-11-18",
-    "industryPe": 30.41,
-    "industryPeUpdatedAt": "2026-11-18",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 27.9,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 40.3,
-    "updatedAt": "2026-11-18"
+    "fubonPrice": 40.0,
+    "updatedAt": "2026-12-21"
   },
   "6231": {
     "paidInCapital": 4.57,
@@ -6314,12 +6315,12 @@
   },
   "3664": {
     "paidInCapital": 7.59,
-    "capitalUpdatedAt": "2026-11-16",
-    "industryPe": 36.6,
-    "industryPeUpdatedAt": "2026-11-16",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 38.31,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 8.0,
-    "updatedAt": "2026-11-16"
+    "fubonPrice": 6.4,
+    "updatedAt": "2026-12-21"
   },
   "3430": {
     "paidInCapital": 3.37,
@@ -6391,13 +6392,13 @@
   },
   "4977": {
     "paidInCapital": 9.1,
-    "capitalUpdatedAt": "2026-11-18",
-    "industryPe": 90.24,
-    "industryPeUpdatedAt": "2026-11-18",
-    "pe": 41.56,
-    "fubonPrice": 197.0,
-    "trailingEps": 4.7401,
-    "updatedAt": "2026-11-18"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 94.54,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 29.01,
+    "fubonPrice": 137.5,
+    "trailingEps": 4.7397,
+    "updatedAt": "2026-12-21"
   },
   "3031": {
     "paidInCapital": 17.32,
@@ -6500,12 +6501,12 @@
   },
   "2722": {
     "paidInCapital": 14.32,
-    "capitalUpdatedAt": "2026-11-16",
-    "industryPe": 17.47,
-    "industryPeUpdatedAt": "2026-11-16",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 16.7,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
     "fubonPrice": 18.8,
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-21"
   },
   "6742": {
     "paidInCapital": 7.13,
@@ -6588,13 +6589,13 @@
   },
   "4581": {
     "paidInCapital": 3.39,
-    "capitalUpdatedAt": "2026-11-10",
-    "industryPe": 27.01,
-    "industryPeUpdatedAt": "2026-11-10",
-    "pe": 11.67,
-    "fubonPrice": 47.5,
-    "trailingEps": 4.0703,
-    "updatedAt": "2026-11-10"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 14.27,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 10.33,
+    "fubonPrice": 44.2,
+    "trailingEps": 4.2788,
+    "updatedAt": "2026-12-21"
   },
   "6925": {
     "paidInCapital": 2.0,
@@ -7189,14 +7190,14 @@
     "updatedAt": "2026-11-03"
   },
   "3016": {
-    "paidInCapital": 29.39,
-    "capitalUpdatedAt": "2026-11-10",
-    "industryPe": 52.31,
-    "industryPeUpdatedAt": "2026-11-10",
-    "pe": 60.88,
-    "fubonPrice": 117.5,
-    "trailingEps": 1.93,
-    "updatedAt": "2026-11-10"
+    "paidInCapital": 29.55,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 42.95,
+    "fubonPrice": 82.9,
+    "trailingEps": 1.9302,
+    "updatedAt": "2026-12-21"
   },
   "3434": {
     "paidInCapital": 3.58,
@@ -7606,13 +7607,13 @@
   },
   "4961": {
     "paidInCapital": 12.13,
-    "capitalUpdatedAt": "2026-10-13",
-    "industryPe": 51.95,
-    "industryPeUpdatedAt": "2026-10-13",
-    "pe": 20.56,
-    "fubonPrice": 183.0,
-    "trailingEps": 8.9008,
-    "updatedAt": "2026-10-13"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 18.42,
+    "fubonPrice": 198.0,
+    "trailingEps": 10.7492,
+    "updatedAt": "2026-12-21"
   },
   "6856": {
     "paidInCapital": 2.82,
@@ -7664,12 +7665,12 @@
   },
   "8080": {
     "paidInCapital": 6.72,
-    "capitalUpdatedAt": "2026-11-19",
-    "industryPe": 23.68,
-    "industryPeUpdatedAt": "2026-11-19",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 23.39,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 27.6,
-    "updatedAt": "2026-11-19"
+    "fubonPrice": 26.95,
+    "updatedAt": "2026-12-21"
   },
   "4195": {
     "paidInCapital": 8.0,
@@ -7730,13 +7731,13 @@
   },
   "1319": {
     "paidInCapital": 59.15,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 14.34,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 10.47,
-    "fubonPrice": 67.3,
-    "trailingEps": 6.4279,
-    "updatedAt": "2026-12-02"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 14.27,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 11.68,
+    "fubonPrice": 75.1,
+    "trailingEps": 6.4298,
+    "updatedAt": "2026-12-21"
   },
   "8942": {
     "paidInCapital": 19.88,
@@ -8022,13 +8023,13 @@
   },
   "1203": {
     "paidInCapital": 24.0,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 47.59,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 21.59,
-    "fubonPrice": 42.1,
-    "trailingEps": 1.95,
-    "updatedAt": "2026-12-02"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 46.9,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 21.21,
+    "fubonPrice": 41.35,
+    "trailingEps": 1.9496,
+    "updatedAt": "2026-12-21"
   },
   "3176": {
     "paidInCapital": 13.93,
@@ -8215,12 +8216,12 @@
   },
   "6240": {
     "paidInCapital": 2.29,
-    "capitalUpdatedAt": "2026-11-16",
-    "industryPe": 25.73,
-    "industryPeUpdatedAt": "2026-11-16",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 27.0,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 32.15,
-    "updatedAt": "2026-11-16"
+    "fubonPrice": 26.95,
+    "updatedAt": "2026-12-21"
   },
   "1323": {
     "paidInCapital": 9.13,
@@ -8380,12 +8381,12 @@
   },
   "6512": {
     "paidInCapital": 2.53,
-    "capitalUpdatedAt": "2026-11-12",
-    "industryPe": 143.7,
-    "industryPeUpdatedAt": "2026-11-12",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 113.69,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 19.9,
-    "updatedAt": "2026-11-12"
+    "fubonPrice": 17.8,
+    "updatedAt": "2026-12-21"
   },
   "8101": {
     "paidInCapital": 1.46,
@@ -8417,13 +8418,13 @@
     "updatedAt": "2026-12-18"
   },
   "5345": {
-    "paidInCapital": 3.78,
-    "capitalUpdatedAt": "2026-11-18",
-    "industryPe": 25.87,
-    "industryPeUpdatedAt": "2026-11-18",
+    "paidInCapital": 5.28,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 25.95,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 19.0,
-    "updatedAt": "2026-11-18"
+    "fubonPrice": 20.7,
+    "updatedAt": "2026-12-21"
   },
   "4198": {
     "paidInCapital": 2.41,
@@ -8436,12 +8437,12 @@
   },
   "7803": {
     "paidInCapital": 9.44,
-    "capitalUpdatedAt": "2026-11-20",
-    "industryPe": 57.73,
-    "industryPeUpdatedAt": "2026-11-20",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 69.34,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 11.15,
-    "updatedAt": "2026-11-20"
+    "fubonPrice": 11.1,
+    "updatedAt": "2026-12-21"
   },
   "3150": {
     "paidInCapital": 4.44,
@@ -8793,23 +8794,23 @@
   },
   "2066": {
     "paidInCapital": 4.45,
-    "capitalUpdatedAt": "2026-10-28",
-    "industryPe": 46.97,
-    "industryPeUpdatedAt": "2026-10-28",
-    "pe": 14.16,
-    "fubonPrice": 51.7,
-    "trailingEps": 3.6511,
-    "updatedAt": "2026-10-28"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 40.75,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 12.63,
+    "fubonPrice": 42.2,
+    "trailingEps": 3.3413,
+    "updatedAt": "2026-12-21"
   },
   "3164": {
     "paidInCapital": 8.6,
-    "capitalUpdatedAt": "2026-10-29",
-    "industryPe": 33.32,
-    "industryPeUpdatedAt": "2026-10-29",
-    "pe": 21.31,
-    "fubonPrice": 17.05,
-    "trailingEps": 0.8001,
-    "updatedAt": "2026-10-29"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 44.65,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 22.64,
+    "fubonPrice": 16.3,
+    "trailingEps": 0.72,
+    "updatedAt": "2026-12-21"
   },
   "6881": {
     "paidInCapital": 1.5,
@@ -8883,13 +8884,13 @@
   },
   "5521": {
     "paidInCapital": 49.23,
-    "capitalUpdatedAt": "2026-10-15",
-    "industryPe": 23.33,
-    "industryPeUpdatedAt": "2026-10-15",
-    "pe": 12.11,
-    "fubonPrice": 11.5,
-    "trailingEps": 0.9496,
-    "updatedAt": "2026-10-15"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 87.61,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 11.68,
+    "fubonPrice": 11.45,
+    "trailingEps": 0.9803,
+    "updatedAt": "2026-12-21"
   },
   "7794": {
     "paidInCapital": 2.8,
@@ -9241,12 +9242,12 @@
   },
   "3432": {
     "paidInCapital": 3.6,
-    "capitalUpdatedAt": "2026-11-19",
-    "industryPe": 32.47,
-    "industryPeUpdatedAt": "2026-11-19",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 32.87,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 12.65,
-    "updatedAt": "2026-11-19"
+    "fubonPrice": 12.1,
+    "updatedAt": "2026-12-21"
   },
   "5353": {
     "paidInCapital": 7.58,
@@ -9327,13 +9328,13 @@
   },
   "4557": {
     "paidInCapital": 4.8,
-    "capitalUpdatedAt": "2026-11-12",
-    "industryPe": 24.37,
-    "industryPeUpdatedAt": "2026-11-12",
-    "pe": 15.59,
-    "fubonPrice": 54.1,
-    "updatedAt": "2026-11-12",
-    "trailingEps": 3.4702
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 14.27,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 13.93,
+    "fubonPrice": 48.35,
+    "updatedAt": "2026-12-21",
+    "trailingEps": 3.4709
   },
   "9950": {
     "paidInCapital": 16.77,
@@ -9434,13 +9435,13 @@
   },
   "8284": {
     "paidInCapital": 4.73,
-    "capitalUpdatedAt": "2026-11-20",
-    "industryPe": 20.5,
-    "industryPeUpdatedAt": "2026-11-20",
-    "pe": 9.82,
-    "fubonPrice": 61.2,
-    "trailingEps": 6.2322,
-    "updatedAt": "2026-11-20"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 27.0,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 10.27,
+    "fubonPrice": 64.0,
+    "trailingEps": 6.2317,
+    "updatedAt": "2026-12-21"
   },
   "9958": {
     "paidInCapital": 24.69,
@@ -9550,12 +9551,12 @@
   },
   "6616": {
     "paidInCapital": 3.54,
-    "capitalUpdatedAt": "2026-11-16",
-    "industryPe": 17.53,
-    "industryPeUpdatedAt": "2026-11-16",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 16.56,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 7.93,
-    "updatedAt": "2026-11-16"
+    "fubonPrice": 6.3,
+    "updatedAt": "2026-12-21"
   },
   "4916": {
     "paidInCapital": 12.41,
@@ -9700,12 +9701,12 @@
   },
   "4131": {
     "paidInCapital": 3.99,
-    "capitalUpdatedAt": "2026-11-19",
-    "industryPe": 29.77,
-    "industryPeUpdatedAt": "2026-11-19",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 30.47,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 30.1,
-    "updatedAt": "2026-11-19"
+    "fubonPrice": 30.45,
+    "updatedAt": "2026-12-21"
   },
   "3581": {
     "paidInCapital": 5.1,
@@ -9849,12 +9850,12 @@
   },
   "2227": {
     "paidInCapital": 30.0,
-    "capitalUpdatedAt": "2026-11-19",
-    "industryPe": 14.38,
-    "industryPeUpdatedAt": "2026-11-19",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 14.27,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 39.5,
-    "updatedAt": "2026-11-19"
+    "fubonPrice": 35.9,
+    "updatedAt": "2026-12-21"
   },
   "3555": {
     "paidInCapital": 4.0,
@@ -9868,12 +9869,12 @@
   },
   "3062": {
     "paidInCapital": 33.01,
-    "capitalUpdatedAt": "2026-11-18",
-    "industryPe": 90.24,
-    "industryPeUpdatedAt": "2026-11-18",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 94.54,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 18.0,
-    "updatedAt": "2026-11-18"
+    "fubonPrice": 18.5,
+    "updatedAt": "2026-12-21"
   },
   "6248": {
     "paidInCapital": 10.0,
@@ -9916,13 +9917,13 @@
   },
   "4906": {
     "paidInCapital": 45.17,
-    "capitalUpdatedAt": "2026-12-03",
-    "industryPe": 91.85,
-    "industryPeUpdatedAt": "2026-12-03",
-    "pe": 1111.67,
-    "fubonPrice": 33.35,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 94.54,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 1203.33,
+    "fubonPrice": 36.1,
     "trailingEps": 0.03,
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-21"
   },
   "6831": {
     "paidInCapital": 6.75,
@@ -10112,13 +10113,13 @@
   },
   "8102": {
     "paidInCapital": 2.34,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 38.82,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 13.93,
-    "fubonPrice": 40.55,
-    "trailingEps": 2.911,
-    "updatedAt": "2026-12-02"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 131.48,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 15.41,
+    "fubonPrice": 44.85,
+    "trailingEps": 2.9104,
+    "updatedAt": "2026-12-21"
   },
   "1419": {
     "paidInCapital": 30.0,
@@ -10241,13 +10242,13 @@
   },
   "6961": {
     "paidInCapital": 2.68,
-    "capitalUpdatedAt": "2026-11-11",
-    "industryPe": 83.39,
-    "industryPeUpdatedAt": "2026-11-11",
-    "pe": 15.69,
-    "fubonPrice": 40.0,
-    "trailingEps": 2.5494,
-    "updatedAt": "2026-11-11"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 54.39,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 15.43,
+    "fubonPrice": 39.35,
+    "trailingEps": 2.5502,
+    "updatedAt": "2026-12-21"
   },
   "4169": {
     "paidInCapital": 6.64,
@@ -10367,12 +10368,12 @@
   },
   "4563": {
     "paidInCapital": 5.5,
-    "capitalUpdatedAt": "2026-11-02",
-    "industryPe": 46.52,
-    "industryPeUpdatedAt": "2026-11-02",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 40.75,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 62.9,
-    "updatedAt": "2026-11-02"
+    "fubonPrice": 56.9,
+    "updatedAt": "2026-12-21"
   },
   "6609": {
     "paidInCapital": 7.25,
@@ -10750,12 +10751,12 @@
   },
   "8488": {
     "paidInCapital": 7.35,
-    "capitalUpdatedAt": "2026-11-10",
-    "industryPe": 63.62,
-    "industryPeUpdatedAt": "2026-11-10",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 25.26,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 8.53,
-    "updatedAt": "2026-11-10"
+    "fubonPrice": 7.92,
+    "updatedAt": "2026-12-21"
   },
   "8011": {
     "paidInCapital": 16.59,
@@ -10818,13 +10819,13 @@
   },
   "8917": {
     "paidInCapital": 16.27,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 21.37,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 21.0,
-    "fubonPrice": 52.5,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 20.94,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 21.04,
+    "fubonPrice": 52.6,
     "trailingEps": 2.5,
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-21"
   },
   "6560": {
     "paidInCapital": 3.35,
@@ -11067,12 +11068,12 @@
   },
   "4102": {
     "paidInCapital": 4.24,
-    "capitalUpdatedAt": "2026-10-30",
-    "industryPe": 45.78,
-    "industryPeUpdatedAt": "2026-10-30",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 30.47,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 18.65,
-    "updatedAt": "2026-10-30"
+    "fubonPrice": 16.55,
+    "updatedAt": "2026-12-21"
   },
   "3325": {
     "paidInCapital": 11.02,
@@ -11145,13 +11146,13 @@
   },
   "8421": {
     "paidInCapital": 6.38,
-    "capitalUpdatedAt": "2026-11-18",
-    "industryPe": 25.87,
-    "industryPeUpdatedAt": "2026-11-18",
-    "pe": 23.89,
-    "fubonPrice": 12.9,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 25.95,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 26.48,
+    "fubonPrice": 14.3,
     "trailingEps": 0.54,
-    "updatedAt": "2026-11-18"
+    "updatedAt": "2026-12-21"
   },
   "6605": {
     "paidInCapital": 16.58,
@@ -11193,13 +11194,13 @@
   },
   "5489": {
     "paidInCapital": 10.27,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 120.18,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 21.09,
-    "fubonPrice": 40.5,
-    "trailingEps": 1.9203,
-    "updatedAt": "2026-12-02"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 113.69,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 23.23,
+    "fubonPrice": 44.6,
+    "trailingEps": 1.9199,
+    "updatedAt": "2026-12-21"
   },
   "8478": {
     "paidInCapital": 9.4,
@@ -11329,13 +11330,13 @@
   },
   "7782": {
     "paidInCapital": 2.32,
-    "capitalUpdatedAt": "2026-11-10",
-    "industryPe": 39.57,
-    "industryPeUpdatedAt": "2026-11-10",
-    "pe": 12.2,
-    "fubonPrice": 24.4,
-    "trailingEps": 2.0,
-    "updatedAt": "2026-11-10"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 16.56,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 9.83,
+    "fubonPrice": 19.65,
+    "trailingEps": 1.999,
+    "updatedAt": "2026-12-21"
   },
   "3691": {
     "paidInCapital": 10.19,
@@ -11672,13 +11673,13 @@
   },
   "6194": {
     "paidInCapital": 4.8,
-    "capitalUpdatedAt": "2026-10-22",
-    "industryPe": 51.25,
-    "industryPeUpdatedAt": "2026-10-22",
-    "pe": 27.86,
-    "fubonPrice": 32.6,
-    "trailingEps": 1.1701,
-    "updatedAt": "2026-10-22"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.64,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 36.81,
+    "fubonPrice": 30.55,
+    "trailingEps": 0.8299,
+    "updatedAt": "2026-12-21"
   },
   "8272": {
     "paidInCapital": 1.9,
@@ -11887,23 +11888,23 @@
   },
   "6506": {
     "paidInCapital": 8.24,
-    "capitalUpdatedAt": "2026-11-03",
-    "industryPe": 12.99,
-    "industryPeUpdatedAt": "2026-11-03",
-    "pe": 13.12,
-    "fubonPrice": 19.55,
-    "trailingEps": 1.4901,
-    "updatedAt": "2026-11-03"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 12.63,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 13.01,
+    "fubonPrice": 18.35,
+    "trailingEps": 1.4105,
+    "updatedAt": "2026-12-21"
   },
   "6214": {
     "paidInCapital": 27.22,
-    "capitalUpdatedAt": "2026-11-16",
-    "industryPe": 33.29,
-    "industryPeUpdatedAt": "2026-11-16",
-    "pe": 19.0,
-    "fubonPrice": 187.5,
-    "trailingEps": 9.8684,
-    "updatedAt": "2026-11-16"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 34.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 21.38,
+    "fubonPrice": 211.0,
+    "trailingEps": 9.869,
+    "updatedAt": "2026-12-21"
   },
   "6569": {
     "paidInCapital": 4.28,
@@ -12812,13 +12813,13 @@
   },
   "5215": {
     "paidInCapital": 6.43,
-    "capitalUpdatedAt": "2026-10-28",
-    "industryPe": 25.39,
-    "industryPeUpdatedAt": "2026-10-28",
-    "pe": 8.91,
-    "fubonPrice": 35.0,
-    "trailingEps": 3.9282,
-    "updatedAt": "2026-10-28"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 30.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 8.61,
+    "fubonPrice": 30.05,
+    "trailingEps": 3.4901,
+    "updatedAt": "2026-12-21"
   },
   "1460": {
     "paidInCapital": 69.46,
@@ -13145,12 +13146,12 @@
   },
   "3466": {
     "paidInCapital": 7.79,
-    "capitalUpdatedAt": "2026-11-13",
-    "industryPe": 38.3,
-    "industryPeUpdatedAt": "2026-11-13",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 38.31,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 25.5,
-    "updatedAt": "2026-11-13"
+    "fubonPrice": 23.0,
+    "updatedAt": "2026-12-21"
   },
   "4999": {
     "paidInCapital": 7.44,
@@ -13163,13 +13164,13 @@
   },
   "6825": {
     "paidInCapital": 4.46,
-    "capitalUpdatedAt": "2026-11-09",
-    "industryPe": 21.96,
-    "industryPeUpdatedAt": "2026-11-09",
-    "pe": 9.32,
-    "fubonPrice": 22.55,
-    "trailingEps": 2.4195,
-    "updatedAt": "2026-11-09"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 22.83,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 10.81,
+    "fubonPrice": 18.6,
+    "trailingEps": 1.7206,
+    "updatedAt": "2026-12-21"
   },
   "6158": {
     "paidInCapital": 5.5,
@@ -13191,13 +13192,13 @@
     "updatedAt": "2026-11-19"
   },
   "8477": {
-    "paidInCapital": 8.42,
-    "capitalUpdatedAt": "2026-11-19",
-    "industryPe": 89.51,
-    "industryPeUpdatedAt": "2026-11-19",
+    "paidInCapital": 8.41,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 83.32,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 11.85,
-    "updatedAt": "2026-11-19"
+    "fubonPrice": 13.65,
+    "updatedAt": "2026-12-21"
   },
   "2390": {
     "paidInCapital": 19.26,
@@ -13268,23 +13269,23 @@
   },
   "8487": {
     "paidInCapital": 2.65,
-    "capitalUpdatedAt": "2026-11-13",
-    "industryPe": 63.6,
-    "industryPeUpdatedAt": "2026-11-13",
-    "pe": 11.87,
-    "fubonPrice": 64.8,
-    "trailingEps": 5.4591,
-    "updatedAt": "2026-11-13"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 69.34,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 10.55,
+    "fubonPrice": 57.6,
+    "trailingEps": 5.4597,
+    "updatedAt": "2026-12-21"
   },
   "4305": {
     "paidInCapital": 5.5,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 14.32,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 9.5,
-    "fubonPrice": 39.15,
-    "trailingEps": 4.1211,
-    "updatedAt": "2026-12-02"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 14.16,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 9.59,
+    "fubonPrice": 39.5,
+    "trailingEps": 4.1189,
+    "updatedAt": "2026-12-21"
   },
   "2538": {
     "paidInCapital": 44.5,
@@ -13298,13 +13299,13 @@
   },
   "1525": {
     "paidInCapital": 7.34,
-    "capitalUpdatedAt": "2026-12-03",
-    "industryPe": 14.55,
-    "industryPeUpdatedAt": "2026-12-03",
-    "pe": 30.05,
-    "fubonPrice": 62.2,
-    "trailingEps": 2.0699,
-    "updatedAt": "2026-12-03"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 14.27,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 30.0,
+    "fubonPrice": 62.1,
+    "trailingEps": 2.07,
+    "updatedAt": "2026-12-21"
   },
   "4905": {
     "paidInCapital": 2.93,
@@ -13367,12 +13368,12 @@
   },
   "3511": {
     "paidInCapital": 8.0,
-    "capitalUpdatedAt": "2026-10-30",
-    "industryPe": 48.25,
-    "industryPeUpdatedAt": "2026-10-30",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.64,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 17.65,
-    "updatedAt": "2026-10-30"
+    "fubonPrice": 15.1,
+    "updatedAt": "2026-12-21"
   },
   "4183": {
     "paidInCapital": 2.38,
@@ -13879,13 +13880,13 @@
   },
   "6846": {
     "paidInCapital": 2.71,
-    "capitalUpdatedAt": "2026-11-10",
-    "industryPe": 28.19,
-    "industryPeUpdatedAt": "2026-11-10",
-    "pe": 12.56,
-    "fubonPrice": 49.0,
-    "trailingEps": 3.9013,
-    "updatedAt": "2026-11-10"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 23.84,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 10.13,
+    "fubonPrice": 39.5,
+    "trailingEps": 3.8993,
+    "updatedAt": "2026-12-21"
   },
   "6906": {
     "paidInCapital": 3.35,
@@ -13988,12 +13989,12 @@
   },
   "1324": {
     "paidInCapital": 7.51,
-    "capitalUpdatedAt": "2026-11-18",
-    "industryPe": 77.3,
-    "industryPeUpdatedAt": "2026-11-18",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 76.32,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 9.33,
-    "updatedAt": "2026-11-18"
+    "fubonPrice": 8.61,
+    "updatedAt": "2026-12-21"
   },
   "5878": {
     "paidInCapital": 2.5,
@@ -14125,13 +14126,13 @@
   },
   "6546": {
     "paidInCapital": 6.68,
-    "capitalUpdatedAt": "2026-11-04",
-    "industryPe": 45.71,
-    "industryPeUpdatedAt": "2026-11-04",
-    "pe": 13.43,
-    "fubonPrice": 54.8,
-    "trailingEps": 4.0804,
-    "updatedAt": "2026-11-04"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 38.31,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 12.46,
+    "fubonPrice": 51.1,
+    "trailingEps": 4.1011,
+    "updatedAt": "2026-12-21"
   },
   "2905": {
     "paidInCapital": 111.04,
@@ -14459,13 +14460,13 @@
   },
   "1467": {
     "paidInCapital": 16.82,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 55.15,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 31.96,
-    "fubonPrice": 7.99,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 55.44,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 29.64,
+    "fubonPrice": 7.41,
     "trailingEps": 0.25,
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-21"
   },
   "1725": {
     "paidInCapital": 18.18,
@@ -14695,12 +14696,13 @@
   },
   "6128": {
     "paidInCapital": 12.76,
-    "capitalUpdatedAt": "2026-11-13",
-    "industryPe": 30.82,
-    "industryPeUpdatedAt": "2026-11-13",
-    "pe": null,
-    "fubonPrice": 17.8,
-    "updatedAt": "2026-11-13"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 30.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 31.12,
+    "fubonPrice": 15.25,
+    "updatedAt": "2026-12-21",
+    "trailingEps": 0.49
   },
   "5530": {
     "paidInCapital": 42.01,
@@ -14724,12 +14726,12 @@
   },
   "2230": {
     "paidInCapital": 6.8,
-    "capitalUpdatedAt": "2026-11-06",
-    "industryPe": 39.4,
-    "industryPeUpdatedAt": "2026-11-06",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 16.56,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 16.55,
-    "updatedAt": "2026-11-06"
+    "fubonPrice": 16.4,
+    "updatedAt": "2026-12-21"
   },
   "6111": {
     "paidInCapital": 10.85,
@@ -14762,12 +14764,12 @@
   },
   "6661": {
     "paidInCapital": 2.33,
-    "capitalUpdatedAt": "2026-11-19",
-    "industryPe": 29.77,
-    "industryPeUpdatedAt": "2026-11-19",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 30.47,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 14.8,
-    "updatedAt": "2026-11-19"
+    "fubonPrice": 14.1,
+    "updatedAt": "2026-12-21"
   },
   "2430": {
     "paidInCapital": 11.68,
@@ -14791,13 +14793,13 @@
   },
   "6170": {
     "paidInCapital": 9.73,
-    "capitalUpdatedAt": "2026-11-20",
-    "industryPe": 29.93,
-    "industryPeUpdatedAt": "2026-11-20",
-    "pe": 10.64,
-    "fubonPrice": 48.0,
-    "trailingEps": 4.5113,
-    "updatedAt": "2026-11-20"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 38.31,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 11.44,
+    "fubonPrice": 51.6,
+    "trailingEps": 4.5105,
+    "updatedAt": "2026-12-21"
   },
   "6414": {
     "paidInCapital": 15.13,
@@ -14891,13 +14893,13 @@
   },
   "4968": {
     "paidInCapital": 9.22,
-    "capitalUpdatedAt": "2026-11-09",
-    "industryPe": 36.62,
-    "industryPeUpdatedAt": "2026-11-09",
-    "pe": 29.81,
-    "fubonPrice": 79.6,
-    "trailingEps": 2.6702,
-    "updatedAt": "2026-11-09"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 30.37,
+    "fubonPrice": 81.1,
+    "trailingEps": 2.6704,
+    "updatedAt": "2026-12-21"
   },
   "8131": {
     "paidInCapital": 44.22,
@@ -15354,13 +15356,13 @@
   },
   "5220": {
     "paidInCapital": 3.97,
-    "capitalUpdatedAt": "2026-11-11",
-    "industryPe": 32.32,
-    "industryPeUpdatedAt": "2026-11-11",
-    "pe": 125.0,
-    "fubonPrice": 20.0,
-    "trailingEps": 0.16,
-    "updatedAt": "2026-11-11"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 33.79,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 29.1,
+    "fubonPrice": 17.75,
+    "trailingEps": 0.61,
+    "updatedAt": "2026-12-21"
   },
   "3528": {
     "paidInCapital": 6.66,
@@ -15766,13 +15768,13 @@
   },
   "6183": {
     "paidInCapital": 15.0,
-    "capitalUpdatedAt": "2026-11-16",
-    "industryPe": 33.29,
-    "industryPeUpdatedAt": "2026-11-16",
-    "pe": 18.21,
-    "fubonPrice": 88.3,
-    "trailingEps": 4.849,
-    "updatedAt": "2026-11-16"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 34.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 23.81,
+    "fubonPrice": 115.5,
+    "trailingEps": 4.8509,
+    "updatedAt": "2026-12-21"
   },
   "8374": {
     "paidInCapital": 8.96,
@@ -15796,22 +15798,22 @@
   },
   "5223": {
     "paidInCapital": 4.46,
-    "capitalUpdatedAt": "2026-12-03",
-    "industryPe": 20.76,
-    "industryPeUpdatedAt": "2026-12-03",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 22.83,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 22.8,
-    "updatedAt": "2026-12-03"
+    "fubonPrice": 22.6,
+    "updatedAt": "2026-12-21"
   },
   "6582": {
     "paidInCapital": 10.62,
-    "capitalUpdatedAt": "2026-11-16",
-    "industryPe": 17.23,
-    "industryPeUpdatedAt": "2026-11-16",
-    "pe": 45.57,
-    "fubonPrice": 31.9,
-    "trailingEps": 0.7,
-    "updatedAt": "2026-11-16"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 15.87,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 39.36,
+    "fubonPrice": 27.55,
+    "trailingEps": 0.6999,
+    "updatedAt": "2026-12-21"
   },
   "1210": {
     "paidInCapital": 89.48,
@@ -16079,21 +16081,21 @@
   },
   "5272": {
     "paidInCapital": 5.53,
-    "capitalUpdatedAt": "2026-11-18",
-    "industryPe": 39.24,
-    "industryPeUpdatedAt": "2026-11-18",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 131.48,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 14.75,
-    "updatedAt": "2026-11-18"
+    "fubonPrice": 13.3,
+    "updatedAt": "2026-12-21"
   },
   "3294": {
     "paidInCapital": 13.2,
-    "capitalUpdatedAt": "2026-11-18",
-    "industryPe": 42.15,
-    "industryPeUpdatedAt": "2026-11-18",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.64,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 25.1,
-    "updatedAt": "2026-11-18"
+    "fubonPrice": 25.7,
+    "updatedAt": "2026-12-21"
   },
   "4722": {
     "paidInCapital": 10.38,
@@ -16233,12 +16235,12 @@
   },
   "7723": {
     "paidInCapital": 4.96,
-    "capitalUpdatedAt": "2026-11-20",
-    "industryPe": 58.32,
-    "industryPeUpdatedAt": "2026-11-20",
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 54.39,
+    "industryPeUpdatedAt": "2026-12-21",
     "pe": null,
-    "fubonPrice": 15.4,
-    "updatedAt": "2026-11-20"
+    "fubonPrice": 15.55,
+    "updatedAt": "2026-12-21"
   },
   "2433": {
     "paidInCapital": 14.45,
@@ -16342,13 +16344,13 @@
   },
   "2701": {
     "paidInCapital": 45.0,
-    "capitalUpdatedAt": "2026-11-20",
-    "industryPe": 16.51,
-    "industryPeUpdatedAt": "2026-11-20",
-    "pe": 16.45,
-    "fubonPrice": 9.87,
-    "trailingEps": 0.6,
-    "updatedAt": "2026-11-20"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 16.7,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 16.67,
+    "fubonPrice": 10.0,
+    "trailingEps": 0.5999,
+    "updatedAt": "2026-12-21"
   },
   "6859": {
     "paidInCapital": 4.16,
@@ -16392,13 +16394,13 @@
   },
   "2739": {
     "paidInCapital": 9.15,
-    "capitalUpdatedAt": "2026-12-02",
-    "industryPe": 16.84,
-    "industryPeUpdatedAt": "2026-12-02",
-    "pe": 7.71,
-    "fubonPrice": 30.3,
-    "trailingEps": 3.93,
-    "updatedAt": "2026-12-02"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 16.7,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 7.93,
+    "fubonPrice": 31.15,
+    "trailingEps": 3.9281,
+    "updatedAt": "2026-12-21"
   },
   "6754": {
     "paidInCapital": 6.6,
@@ -16537,13 +16539,13 @@
   },
   "3206": {
     "paidInCapital": 5.89,
-    "capitalUpdatedAt": "2026-12-03",
-    "industryPe": 42.09,
-    "industryPeUpdatedAt": "2026-12-03",
-    "pe": 13.25,
-    "fubonPrice": 27.7,
-    "trailingEps": 2.0906,
-    "updatedAt": "2026-12-03"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.64,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 13.37,
+    "fubonPrice": 27.95,
+    "trailingEps": 2.0905,
+    "updatedAt": "2026-12-21"
   },
   "6728": {
     "paidInCapital": 3.01,
@@ -16557,13 +16559,13 @@
   },
   "7805": {
     "paidInCapital": 3.98,
-    "capitalUpdatedAt": "2026-12-03",
-    "industryPe": 81.83,
-    "industryPeUpdatedAt": "2026-12-03",
-    "pe": 10.03,
-    "fubonPrice": 374.0,
-    "trailingEps": 37.2881,
-    "updatedAt": "2026-12-03"
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 83.32,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 10.65,
+    "fubonPrice": 397.0,
+    "trailingEps": 37.277,
+    "updatedAt": "2026-12-21"
   },
   "3257": {
     "paidInCapital": 7.98,
@@ -17111,5 +17113,144 @@
     "fubonPrice": 117.5,
     "trailingEps": 7.2219,
     "updatedAt": "2026-12-18"
+  },
+  "2419": {
+    "paidInCapital": 32.13,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 94.54,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 111.14,
+    "fubonPrice": 24.45,
+    "trailingEps": 0.22,
+    "updatedAt": "2026-12-21"
+  },
+  "1726": {
+    "paidInCapital": 16.2,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 25.65,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 12.09,
+    "fubonPrice": 73.6,
+    "trailingEps": 6.0877,
+    "updatedAt": "2026-12-21"
+  },
+  "6767": {
+    "paidInCapital": 3.92,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 30.47,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": null,
+    "fubonPrice": 22.65,
+    "updatedAt": "2026-12-21"
+  },
+  "7843": {
+    "paidInCapital": 3.66,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.17,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 5.91,
+    "fubonPrice": 44.3,
+    "trailingEps": 7.4958,
+    "updatedAt": "2026-12-21"
+  },
+  "3645": {
+    "paidInCapital": 13.68,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 32.87,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 21.96,
+    "fubonPrice": 47.65,
+    "trailingEps": 2.1699,
+    "updatedAt": "2026-12-21"
+  },
+  "7801": {
+    "paidInCapital": 2.08,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 27.0,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 18.71,
+    "fubonPrice": 71.1,
+    "trailingEps": 3.8001,
+    "updatedAt": "2026-12-21"
+  },
+  "4580": {
+    "paidInCapital": 4.68,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 40.75,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 14.92,
+    "fubonPrice": 77.3,
+    "trailingEps": 5.181,
+    "updatedAt": "2026-12-21"
+  },
+  "3694": {
+    "paidInCapital": 15.49,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 94.54,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 12.43,
+    "fubonPrice": 41.4,
+    "trailingEps": 3.3307,
+    "updatedAt": "2026-12-21"
+  },
+  "3380": {
+    "paidInCapital": 54.17,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 94.54,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 230.38,
+    "fubonPrice": 29.95,
+    "trailingEps": 0.13,
+    "updatedAt": "2026-12-21"
+  },
+  "8058": {
+    "paidInCapital": 7.6,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 26.88,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 23.94,
+    "fubonPrice": 68.7,
+    "trailingEps": 2.8697,
+    "updatedAt": "2026-12-21"
+  },
+  "7872": {
+    "paidInCapital": 3.28,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 131.48,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 11.29,
+    "fubonPrice": 33.2,
+    "trailingEps": 2.9407,
+    "updatedAt": "2026-12-21"
+  },
+  "6124": {
+    "paidInCapital": 18.25,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 39.64,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 167.86,
+    "fubonPrice": 23.5,
+    "trailingEps": 0.14,
+    "updatedAt": "2026-12-21"
+  },
+  "1788": {
+    "paidInCapital": 4.45,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 30.47,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 13.91,
+    "fubonPrice": 123.5,
+    "trailingEps": 8.8785,
+    "updatedAt": "2026-12-21"
+  },
+  "6270": {
+    "paidInCapital": 7.21,
+    "capitalUpdatedAt": "2026-12-21",
+    "industryPe": 14.71,
+    "industryPeUpdatedAt": "2026-12-21",
+    "pe": 16.09,
+    "fubonPrice": 25.75,
+    "trailingEps": 1.6004,
+    "updatedAt": "2026-12-21"
   }
 }
